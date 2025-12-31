@@ -8,4 +8,5 @@
 #Default usage for generator dont overwrite these. If need to update need to carry forward changes.
 .gitignore
 requirements.txt
+README.md
 **/client/**
