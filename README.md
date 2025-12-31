@@ -205,6 +205,18 @@ All URIs are relative to `https://api.clashperk.com/v1`
 
 See [docs/](docs/) for complete API documentation.
 
+## Disclaimer
+
+This project is an **unofficial** Python client for the ClashPerk API. It is not developed, maintained, or endorsed by ClashPerk or its team.
+
+- **ClashPerk** is a third-party service for Clash of Clans Discord bots
+- **Clash of Clans** is a trademark of Supercell Oy
+- This client is provided "as is" without warranty of any kind
+
+For official ClashPerk support, visit [discord.gg/ppuppun](https://discord.gg/ppuppun).
+
 ## License
 
-This project is for internal use with ClashPerk services.
+This client library is licensed under the [MIT License](LICENSE) - free to use, modify, and distribute.
+
+**Note:** This license covers only the client library code. Use of the ClashPerk API itself is subject to [ClashPerk's Terms of Service](https://clashperk.com/terms) and requires separate authorization from the ClashPerk team.

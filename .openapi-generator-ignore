@@ -9,4 +9,5 @@
 .gitignore
 requirements.txt
 README.md
+LICENSE
 **/client/**
