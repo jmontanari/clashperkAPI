@@ -607,7 +607,7 @@ class PlayersApi:
         _content_type: Optional[StrictStr] = None,
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
-    ) -> List[object]:
+    ) -> AggregateAttackHistoryItemsDto:
         """aggregate_clan_war_league_history
 
 
@@ -647,7 +647,7 @@ class PlayersApi:
         )
 
         _response_types_map: Dict[str, Optional[str]] = {
-            '200': "List[object]",
+            '200': "AggregateAttackHistoryItemsDto",
             '500': "ErrorResponseDto",
         }
         response_data = self.api_client.call_api(
@@ -678,7 +678,7 @@ class PlayersApi:
         _content_type: Optional[StrictStr] = None,
         _headers: Optional[Dict[StrictStr, Any]] = None,
         _host_index: Annotated[StrictInt, Field(ge=0, le=0)] = 0,
-    ) -> ApiResponse[List[object]]:
+    ) -> ApiResponse[AggregateAttackHistoryItemsDto]:
         """aggregate_clan_war_league_history
 
 
@@ -718,7 +718,7 @@ class PlayersApi:
         )
 
         _response_types_map: Dict[str, Optional[str]] = {
-            '200': "List[object]",
+            '200': "AggregateAttackHistoryItemsDto",
             '500': "ErrorResponseDto",
         }
         response_data = self.api_client.call_api(
@@ -789,7 +789,7 @@ class PlayersApi:
         )
 
         _response_types_map: Dict[str, Optional[str]] = {
-            '200': "List[object]",
+            '200': "AggregateAttackHistoryItemsDto",
             '500': "ErrorResponseDto",
         }
         response_data = self.api_client.call_api(
